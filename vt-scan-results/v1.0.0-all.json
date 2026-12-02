@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-01 14:57:36.368888+00:00",
+    "date": "2026-12-02 20:40:11.200198+00:00",
     "results": {
         "flowkeeper-1.1.0-windows-11-arm-pyinstaller-installer.exe": {
             "ALYac": {
@@ -200,7 +200,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Sophos": {
                 "details": null,
@@ -219,6 +219,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -474,7 +478,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -509,6 +513,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -780,7 +788,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "Sophos": {
                 "details": null,
@@ -799,6 +807,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -1054,7 +1066,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -1089,6 +1101,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -1344,7 +1360,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -1379,6 +1395,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -1672,6 +1692,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Trapmine": {
+                "details": null,
+                "type": "undetected"
+            },
             "TrellixENS": {
                 "details": null,
                 "type": "undetected"
@@ -1924,7 +1948,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -1959,6 +1983,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -2230,7 +2258,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "failure"
+                "type": "undetected"
             },
             "Sophos": {
                 "details": null,
@@ -2249,6 +2277,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -2542,6 +2574,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Trapmine": {
+                "details": null,
+                "type": "undetected"
+            },
             "TrellixENS": {
                 "details": null,
                 "type": "undetected"
@@ -2794,7 +2830,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -2829,6 +2865,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3084,7 +3124,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -3119,6 +3159,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3374,7 +3418,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -3390,7 +3434,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "Sophos": {
                 "details": null,
@@ -3409,6 +3453,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3664,7 +3712,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -3699,6 +3747,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3954,7 +4006,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -3989,6 +4041,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
@@ -4279,6 +4335,10 @@
                 "type": "undetected"
             },
             "Tencent": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Trapmine": {
                 "details": null,
                 "type": "undetected"
             },
