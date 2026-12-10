@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-09 10:25:19.985325+00:00",
+    "date": "2026-12-10 13:45:38.224509+00:00",
     "results": {
         "flowkeeper-1.1.0-windows-11-arm-pyinstaller-installer.exe": {
             "ALYac": {
@@ -200,7 +200,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "failure"
             },
             "Sophos": {
                 "details": null,
@@ -215,6 +215,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -338,7 +342,7 @@
             },
             "BitDefender": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "BitDefenderFalx": {
                 "details": null,
@@ -362,7 +366,7 @@
             },
             "ClamAV": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "CrowdStrike": {
                 "details": null,
@@ -478,7 +482,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -509,6 +513,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -600,7 +608,7 @@
             },
             "AVG": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Acronis": {
                 "details": null,
@@ -620,7 +628,7 @@
             },
             "Avast": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Avast-Mobile": {
                 "details": null,
@@ -632,7 +640,7 @@
             },
             "BitDefender": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "BitDefenderFalx": {
                 "details": null,
@@ -672,7 +680,7 @@
             },
             "DeepInstinct": {
                 "details": null,
-                "type": "undetected"
+                "type": "failure"
             },
             "DrWeb": {
                 "details": null,
@@ -704,7 +712,7 @@
             },
             "Google": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Gridinsoft": {
                 "details": null,
@@ -724,11 +732,11 @@
             },
             "K7GW": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Kaspersky": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Kingsoft": {
                 "details": null,
@@ -772,7 +780,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -788,7 +796,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Sophos": {
                 "details": null,
@@ -803,6 +811,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -840,7 +852,7 @@
             },
             "Varist": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "ViRobot": {
                 "details": null,
@@ -1066,7 +1078,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -1097,6 +1109,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -1394,6 +1410,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Tamiza": {
+                "details": null,
+                "type": "undetected"
+            },
             "Tencent": {
                 "details": null,
                 "type": "undetected"
@@ -1670,7 +1690,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Sophos": {
                 "details": null,
@@ -1685,6 +1705,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -1948,7 +1972,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -1979,6 +2003,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -2126,7 +2154,7 @@
             },
             "ClamAV": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "CrowdStrike": {
                 "details": null,
@@ -2138,11 +2166,11 @@
             },
             "Cynet": {
                 "details": null,
-                "type": "undetected"
+                "type": "type-unsupported"
             },
             "DeepInstinct": {
                 "details": null,
-                "type": "failure"
+                "type": "undetected"
             },
             "DrWeb": {
                 "details": null,
@@ -2242,7 +2270,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -2258,7 +2286,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Sophos": {
                 "details": null,
@@ -2276,6 +2304,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Tamiza": {
+                "details": null,
+                "type": "confirmed-timeout"
+            },
             "Tencent": {
                 "details": null,
                 "type": "undetected"
@@ -2286,7 +2318,7 @@
             },
             "TrellixENS": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "TrendMicro": {
                 "details": null,
@@ -2536,7 +2568,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -2567,6 +2599,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -2714,7 +2750,7 @@
             },
             "ClamAV": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "CrowdStrike": {
                 "details": null,
@@ -2762,7 +2798,7 @@
             },
             "Google": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "Gridinsoft": {
                 "details": null,
@@ -2830,7 +2866,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -2846,7 +2882,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "Sophos": {
                 "details": null,
@@ -2861,6 +2897,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3158,6 +3198,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Tamiza": {
+                "details": null,
+                "type": "undetected"
+            },
             "Tencent": {
                 "details": null,
                 "type": "undetected"
@@ -3452,6 +3496,10 @@
                 "details": null,
                 "type": "undetected"
             },
+            "Tamiza": {
+                "details": null,
+                "type": "undetected"
+            },
             "Tencent": {
                 "details": null,
                 "type": "undetected"
@@ -3712,7 +3760,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "timeout"
+                "type": "undetected"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -3743,6 +3791,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -3804,7 +3856,7 @@
             },
             "Zillya": {
                 "details": null,
-                "type": "failure"
+                "type": "undetected"
             },
             "ZoneAlarm": {
                 "details": null,
@@ -3938,7 +3990,7 @@
             },
             "Google": {
                 "details": null,
-                "type": "failure"
+                "type": "undetected"
             },
             "Gridinsoft": {
                 "details": null,
@@ -4037,6 +4089,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -4128,7 +4184,7 @@
             },
             "AVG": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Acronis": {
                 "details": null,
@@ -4148,7 +4204,7 @@
             },
             "Avast": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Avast-Mobile": {
                 "details": null,
@@ -4160,7 +4216,7 @@
             },
             "BitDefender": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "BitDefenderFalx": {
                 "details": null,
@@ -4200,7 +4256,7 @@
             },
             "DeepInstinct": {
                 "details": null,
-                "type": "undetected"
+                "type": "failure"
             },
             "DrWeb": {
                 "details": null,
@@ -4232,7 +4288,7 @@
             },
             "Google": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Gridinsoft": {
                 "details": null,
@@ -4252,11 +4308,11 @@
             },
             "K7GW": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Kaspersky": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Kingsoft": {
                 "details": null,
@@ -4300,7 +4356,7 @@
             },
             "Rising": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "SUPERAntiSpyware": {
                 "details": null,
@@ -4316,7 +4372,7 @@
             },
             "Skyhigh": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "Sophos": {
                 "details": null,
@@ -4331,6 +4387,10 @@
                 "type": "type-unsupported"
             },
             "TACHYON": {
+                "details": null,
+                "type": "undetected"
+            },
+            "Tamiza": {
                 "details": null,
                 "type": "undetected"
             },
@@ -4368,7 +4428,7 @@
             },
             "Varist": {
                 "details": null,
-                "type": "undetected"
+                "type": "timeout"
             },
             "ViRobot": {
                 "details": null,
